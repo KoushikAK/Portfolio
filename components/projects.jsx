@@ -42,7 +42,7 @@ export function ProjectsTimeline() {
       ],
       github:
         "https://github.com/KoushikAK/AI-Powered-Event-Organizer-Platform",
-      demo: "https://spott.vercel.app",
+      demo: "https://ai-powered-event-organizer-platform-tbq1-p6znh0mja.vercel.app/",
     },
     {
       title: "Pixxel - AI-Powered Image Editor",
@@ -62,7 +62,7 @@ export function ProjectsTimeline() {
         "https://placehold.co/500x500/4F46E5/FFFFFF?text=AI+Editing+Tools",
       ],
       github: "https://github.com/KoushikAK/pixxel",
-      demo: "https://ai-powered-event-organizer-platform-tbq1-p6znh0mja.vercel.app/",
+      demo: "#",
     },
     {
       title: "Creatr - Content Creation Platform",
