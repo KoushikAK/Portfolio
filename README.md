@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Portfolify 🚀 - Developer Portfolio Builder SaaS
 
-## Getting Started
+Portfolify is a premium, self-contained Next.js SaaS platform that lets developers design, manage, and host their public portfolios in seconds. 
 
-First, run the development server:
+Featuring interactive scroll timelines, responsive dialog layouts, direct recruiter inbox routing, and multiple handcrafted visual themes, users can set up a professional public profile URL (e.g., `portfolify.dev/[username]`) with zero configuration.
 
+---
+
+## ✨ Features
+
+- **SaaS Marketing Landing Page:** A premium marketing page built with high-quality dark styling, interactive pricing, feature matrices, and FAQ lists.
+- **Dynamic Timeline Builder:** A gorgeous scroll-triggered project timeline that lists milestones and details dynamically.
+- **Visual Theme Customizer:** One-click toggling between **Sleek Space Dark**, **Cyberpunk Neon Grid**, **Warm Amber Glow**, and **Royal Indigo Waves**.
+- **Interactive Control Panel Dashboard:** Add/Edit/Delete profile records, project showpieces, technology badges, and career experience histories.
+- **Simulated Auth Layer:** Fast, clean authentication endpoints (`/login` & `/register`) to configure custom public profiles.
+- **Integrated Inbox:** A direct message dashboard panel collecting recruiter submissions from the public profile contact forms.
+- **Lenis Smooth Scroll:** Global, high-fidelity smooth wheel scrolling with lerping and duration parameters.
+- **GSAP Animations:** Premium animation entries and ScrollTriggers for high-end web styling.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js 16 (App Router, Turbopack)
+- **Styling:** Tailwind CSS v4, Vanilla CSS
+- **Animations & Scrolling:** GSAP, `@gsap/react`, Lenis
+- **UI Components:** Shadcn/ui primitives, Radix, Lucide React
+- **Database:** Local file-based JSON storage (`data/db.json`)
+- **Package Manager:** pnpm
+
+---
+
+## 🚀 Getting Started
+
+### 1. Install Dependencies
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Run the Development Server
+```bash
+pnpm run dev
+```
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 3. Build for Production
+```bash
+pnpm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📁 Project Architecture & Data Scheme
 
-To learn more about Next.js, take a look at the following resources:
+Portfolify uses a self-contained filesystem-based storage (`data/db.json`) managed by a secure controller layer at `lib/db.js`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### User Schema:
+```json
+{
+  "username": "koushik",
+  "password": "password123",
+  "profile": {
+    "name": "Koushik",
+    "title": "Frontend Developer",
+    "bio": "...",
+    "socials": {
+      "github": "...",
+      "linkedin": "..."
+    }
+  },
+  "skills": {
+    "Frontend": ["HTML5", "React"]
+  },
+  "projects": [],
+  "experience": [],
+  "settings": {
+    "theme": "sleek-dark"
+  },
+  "messages": []
+}
+```
+*Note: Default portfolio details are automatically seeded for the demo user `koushik` during database initialization.*

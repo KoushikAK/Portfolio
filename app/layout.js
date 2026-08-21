@@ -9,25 +9,30 @@ const jost = Jost({
   weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900']
 });
 
+import { Providers } from "@/components/providers";
+
 export const metadata = {
-  title: "Portfolio",
-  description: "Showcasing my work and projects",
+  title: "Portfolify - Developer Portfolio Builder SaaS",
+  description: "Create, customize, and deploy premium developer portfolios in seconds.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning scroll-behavior="smooth">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${jost.className}`}
-      ><ThemeProvider
-        attribute="class"
-        defaultTheme="system"
-        enableSystem
-        disableTransitionOnChange
       >
-          <Header />
-          <main className="min-h-screen">{children}</main>
-        </ThemeProvider>
+        <Providers>
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange
+          >
+            <Header />
+            <main className="min-h-screen">{children}</main>
+          </ThemeProvider>
+        </Providers>
       </body>
     </html>
   );
