@@ -6,10 +6,10 @@ import { ArrowRight } from "lucide-react";
 
 export default function HeroSection() {
   return (
-    <section className="relative w-full min-h-screen bg-gradient-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] text-white flex flex-col items-center justify-center px-6 md:px-12 lg:px-24 overflow-hidden">
+    <section className="relative w-full min-h-screen bg-linear-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] text-white flex flex-col items-center justify-center px-6 md:px-12 lg:px-24 overflow-hidden">
       {/* Background Premium Glow */}
-      <div className="absolute top-0 left-0 w-[700px] h-[700px] bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 blur-[200px] opacity-30 rounded-full" />
-      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 blur-[180px] opacity-20 rounded-full" />
+      <div className="absolute top-0 left-0 w-175 h-175 bg-linear-to-r from-pink-500 via-purple-500 to-indigo-500 blur-[200px] opacity-30 rounded-full" />
+      <div className="absolute bottom-0 right-0 w-125 h-125 bg-linear-to-r from-indigo-500 via-purple-500 to-pink-500 blur-[180px] opacity-20 rounded-full" />
 
       {/* Content */}
       <motion.div
